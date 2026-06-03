@@ -1,0 +1,20 @@
+/** 页面内图标（emoji + 主题色，不依赖 PNG） */
+export const ICON_MAP = {
+  search: { emoji: '🔍', theme: 'gray' },
+  fire: { emoji: '🔥', theme: 'hot' },
+  cart: { emoji: '🛒', theme: 'cart' },
+  'cart-add': { emoji: '➕', theme: 'cart' },
+  user: { emoji: '👤', theme: 'user' },
+  order: { emoji: '📦', theme: 'order' },
+  'arrow-right': { emoji: '›', theme: 'gray' },
+  location: { emoji: '📍', theme: 'loc' },
+  phone: { emoji: '📱', theme: 'phone' },
+  delete: { emoji: '🗑', theme: 'danger' },
+  plus: { emoji: '+', theme: 'gray' },
+  minus: { emoji: '−', theme: 'gray' },
+  gift: { emoji: '🎁', theme: 'gift' },
+  shield: { emoji: '🛡', theme: 'shield' },
+  'empty-cart': { emoji: '🛒', theme: 'empty' },
+  home: { emoji: '🏠', theme: 'home' },
+  category: { emoji: '📂', theme: 'cat' },
+};

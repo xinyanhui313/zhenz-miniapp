@@ -1,0 +1,128 @@
+.page {
+  min-height: 100vh;
+  background: $bg-page;
+}
+
+.card {
+  background: $bg-card;
+  border-radius: $radius-lg;
+  margin: $spacing-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: $text-primary;
+  margin-bottom: $spacing-md;
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.section-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28rpx $spacing-md 16rpx;
+}
+.section-bar__title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: $text-primary;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+.section-bar__sub {
+  font-size: 24rpx;
+  color: $text-secondary;
+}
+
+.price {
+  color: $primary;
+  font-weight: 700;
+  letter-spacing: -0.5rpx;
+}
+.price-lg { font-size: 48rpx; line-height: 1.1; }
+.price-md { font-size: 34rpx; }
+.price-sm { font-size: 28rpx; }
+.price-symbol { font-size: 0.65em; margin-right: 2rpx; }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6rpx 14rpx;
+  border-radius: $radius-sm;
+  font-size: 22rpx;
+  background: rgba($primary, 0.08);
+  color: $primary;
+  font-weight: 500;
+}
+.tag--hot {
+  background: $gradient-brand;
+  color: #fff;
+}
+
+.btn-primary {
+  background: $gradient-brand;
+  color: #fff;
+  border: none;
+  border-radius: $radius-full;
+  font-size: 28rpx;
+  font-weight: 600;
+  box-shadow: $shadow-float;
+}
+.btn-secondary {
+  background: $accent-soft;
+  color: $primary-dark;
+  border: none;
+  border-radius: $radius-full;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+.safe-bottom {
+  padding-bottom: calc(24rpx + env(safe-area-inset-bottom));
+}
+
+.input-cell {
+  display: flex;
+  align-items: flex-start;
+  gap: 16rpx;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid $border;
+}
+.input-cell:last-child { border-bottom: none; }
+.input-cell input,
+.input-cell textarea {
+  flex: 1;
+  font-size: 28rpx;
+  color: $text-primary;
+}
+.ph { color: $text-placeholder; }
+
+.status-pill {
+  font-size: 24rpx;
+  font-weight: 500;
+  padding: 8rpx 18rpx;
+  border-radius: $radius-full;
+  background: rgba($primary, 0.1);
+  color: $primary;
+}
+.status-pill--done {
+  background: rgba(#00b894, 0.12);
+  color: #00b894;
+}
+.status-pill--cancel {
+  background: $bg-muted;
+  color: $text-secondary;
+}
+
+.arrow-text {
+  font-size: 40rpx;
+  color: $text-placeholder;
+  font-weight: 300;
+  line-height: 1;
+}

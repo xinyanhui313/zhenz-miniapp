@@ -1,0 +1,23 @@
+{
+  "name": "臻选商城",
+  "appid": "__UNI__ZHENZ_MALL",
+  "description": "臻选商城微信小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "wxb440019504509e9a",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于展示附近配送信息"
+      }
+    }
+  },
+  "vueVersion": "3"
+}
